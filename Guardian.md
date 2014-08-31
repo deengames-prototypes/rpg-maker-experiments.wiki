@@ -1,0 +1,1 @@
+Experimenting with the theme of: praying in the masjid gives 27x reward.
