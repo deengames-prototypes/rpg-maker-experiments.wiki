@@ -1,7 +1,7 @@
 # Core Gameplay
 ## Gameplay
 
-More on this in [[Brainstorming]]. For now, the core gameplay definitely includes:
+More on this in Brainstorming. For now, the core gameplay definitely includes:
 
 - A single player moving around on the map
 - Fighting/attacking
@@ -36,3 +36,29 @@ Should it be like Lunar or Lufia II where everything is on the world map? Maybe 
 
 - http://yanflychannel.wordpress.com/rmvxa/battle-scripts/visual-battlers/
 - http://www.gdunlimited.net/scripts/rpg-maker-vx/custom-battle-scripts/rpg-tankentai-sideview-battle-system
+
+# Brainstorming
+Various notes from our brainstorming sessions.
+
+### April 6, 2014
+
+- Lighting sword that shoots lighting balls
+- Enemies are skeletons and trolls
+- Enemy sizes are small, medium, and large
+- RPG-style would be nice
+- You engage in various quests
+- Lighting should shock enemies
+- Some enemies have thorns; attacking then their thorns are out, results in getting hurt.
+- There's money/diamonds/crystals (some currency)
+- Laser weapon that shoots laser balls
+- A laser shield
+- You can buy/upgrade armour
+- Represent health as hearts; heal/die
+- HP goes up when you fight more
+- Crafting
+- Saying takbeer before every attack
+- Have a healer (raaqi) character (so you learn du'as)
+- You have a cape
+- Enemies can miss
+- Main area is a castle with markets
+- Can use items in-battle (eg. potions that heal HP)
