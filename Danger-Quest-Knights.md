@@ -1,3 +1,5 @@
+An experimental project with cousins. Lots and lots of cousins.
+
 # Core Gameplay
 ## Gameplay
 
