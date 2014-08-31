@@ -1,3 +1,5 @@
+My kid's game.
+
 # Story
 
 There was a kid and the robbers took his mom (who wears hijab). And he found some money, bought and ate food until get became big and then bought a sword and a shield and armour and now he's going to save her.
