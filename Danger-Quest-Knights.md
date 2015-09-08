@@ -13,9 +13,9 @@ More on this in Brainstorming. For now, the core gameplay definitely includes:
 - Not clear on main map movement; most likely real-time.
 
 # Basic Quests
-- Goblin Quest: go to the goblin cave, beat the goblin king, and recover the stolen treasure.
-- Minion Quest: kill the boss guy in the dungeon who has tons of minions
-- Dragon's Quest: go get the special globe from the haunted castle. Watch out for the dragon!
+- **Goblin Quest (Xenocide):** go to the goblin cave, beat the goblin king, and all the goblins, and recover the stolen treasure. 
+- **Minion Quest (Artifact Hunt)**: find all the artifacts from the dungeon. Boss has minions. Lots of 'em. And not the yellow type, either.
+- **Dragon's Quest (Chased):** go get the special globe from the haunted castle. Watch out for the dragon! If he catches you, you're dinner. (Well, technically, you're a snack.)
 
 # Battle Engines
 Should it be like Lunar or Lufia II where everything is on the world map? Maybe weapons have different effects (sword = fire to bushes/torches, ice = freeze enemies/water, etc.)
