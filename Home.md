@@ -1,4 +1,2 @@
 - [[Ancient Grotto]]
 - [[Danger Quest Knights]]
-- [[Guardian]]
-- [[Save Mom]]
