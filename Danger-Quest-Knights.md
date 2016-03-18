@@ -1,3 +1,5 @@
+Obsolete. See [issue #1](http://github.com/ashes999/rpg-maker-experiments/issues/1)
+
 An experimental project with kids. Lots and lots of kids.
 
 # Core Gameplay
